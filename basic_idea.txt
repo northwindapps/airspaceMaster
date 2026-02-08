@@ -1,0 +1,14 @@
+Game Concept: AWACS Simulator Game
+
+Actors:
+-AWACS: The Player
+-Friendly Planes: Fighters, Tankers
+-Enemy Planes: Intruders, Bombers
+
+Game Rules:
+-Maintain Air Superiority for a specific duration.
+
+Player Actions:
+-Surveillance: Detect and identify bogies on the radar.
+-Information Sharing: Alert friendly planes about enemy numbers, position, and altitude.
+-Logistics Management: Set up rearming and refueling tasks to keep fighters in the air.
